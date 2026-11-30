@@ -112,7 +112,7 @@ ul { list-style: none; }
 .big { flex: 1; min-height: 0; display: grid; place-items: center; container-type: size; pointer-events: none; user-select: none; }
 .big i { font-family: var(--latin); font-style: normal; font-size: clamp(60px, min(128cqh, (16.73vw - 2 * clamp(14px, 1.6vw, 24px)) * 1.5), 400px); line-height: .8; color: var(--paper); transition: transform .9s var(--ease); }
 .col-foot { position: relative; z-index: 2; }
-.col-foot h2 { font-family: var(--serif); font-weight: 700; font-size: clamp(18px, 1.45vw, 24px); line-height: 1.35; text-wrap: balance; }
+.col-foot h2 { font-family: var(--serif); font-weight: 700; font-size: clamp(18px, 1.45vw, 24px); line-height: 1.35; word-break: keep-all; overflow-wrap: anywhere; }
 .go em { font-style: normal; }
 @media (min-width: 841px) {
   .col-foot h2 { display: flex; align-items: center; min-height: var(--h2h, 0px); }
@@ -958,7 +958,7 @@ html.opening .op { display: block; position: fixed; inset: 0; z-index: 100; --fw
         <div class="col-head"><span>01</span><i>Reform</i></div>
         <span class="big" aria-hidden="true"><i>R</i></span>
         <div class="col-foot">
-          <h2>リエールセレクト</h2>
+          <h2>リエール<wbr>セレクト</h2>
           <p>健康・美容・生活を改善する商品のオンラインショップ</p>
           <span class="go"><em>ショップへ</em><b class="ext">↗</b></span>
         </div>
@@ -976,7 +976,7 @@ html.opening .op { display: block; position: fixed; inset: 0; z-index: 100; --fw
         <div class="col-head"><span>03</span><i>Elegant &amp; Entertain</i></div>
         <span class="big" aria-hidden="true"><i>E</i></span>
         <div class="col-foot">
-          <h2>不動産・コンサルタント</h2>
+          <h2>不動産・<wbr>コンサルタント</h2>
           <p>賃貸・管理・売買・買取から、コンサルタントまでご相談を</p>
           <span class="go"><em>詳しく見る</em><b class="in">→</b></span>
         </div>
@@ -985,7 +985,7 @@ html.opening .op { display: block; position: fixed; inset: 0; z-index: 100; --fw
         <div class="col-head"><span>04</span><i>Institute</i></div>
         <span class="big" aria-hidden="true"><i>I</i></span>
         <div class="col-foot">
-          <h2>リエール再生医療研究所</h2>
+          <h2>リエール<wbr>再生医療研究所</h2>
           <p>再生医療の技術を活用した、再生美容商品の研究・開発</p>
           <span class="go"><em>公式サイトへ</em><b class="ext">↗</b></span>
         </div>
@@ -994,7 +994,7 @@ html.opening .op { display: block; position: fixed; inset: 0; z-index: 100; --fw
         <div class="col-head"><span>05</span><i>Reliable</i></div>
         <span class="big" aria-hidden="true"><i>R</i></span>
         <div class="col-foot">
-          <h2>メディア＆講演</h2>
+          <h2>メディア<wbr>＆講演</h2>
           <p>エンターテイメント・メディア活動・マネジメント</p>
           <span class="go"><em>詳しく見る</em><b class="in">→</b></span>
         </div>
